@@ -29,43 +29,43 @@ test ! -e "$HOME/.agents/skills/vibe-reading" && \
 
 If the same skill is installed, back it up and intentionally update it; do not install duplicate versions. A project can use its `.agents/skills/` directory instead. Consult the [official skill documentation](https://learn.chatgpt.com/docs/build-skills) for your client. Restart Codex if it does not appear. This is a standalone skill, not a published plugin.
 
-## Start
+## How to use it: just tell AI what you want to read
 
-Open or attach the file. Try:
+After installation, tell your connected agent:
 
 ```text
-Use $vibe-reading to help me understand how this study uses multiple streams of learner data
-to infer self-regulated learning processes. I have 60 minutes. Start with my reading goal,
-prepare the MarginNote map, navigate independent reading, and organize our discussion
-as comments on the relevant cards.
+I want to read [paper title].
 ```
 
-## Four stages
+If the paper is unavailable, provide an authorized PDF. If the skill is not automatically selected, invoke `$vibe-reading` explicitly. Grant only the necessary local application/file permissions when asked. **You do not need to manually execute the four-stage procedure.** AI takes care of the mechanics; you define the goal, read, think and discuss.
 
-### 1. Set the reading goal
+## What the agent does for you
 
-State your objective, existing knowledge and available time. The assistant plans the priority passages, argument roles, page numbers, time estimates and stopping point. Confirm the goal before moving to preparation.
+### 1. AI confirms your reading goal
 
-### 2. Prepare a source-linked map
+AI asks what you want to learn and how much time you have, then proposes a route through the paper's argument with page locators, priorities and a stopping point. You confirm or adjust the goal; the agent proceeds.
 
-If using MarginNote 5, find the paper in the existing local library before downloading another copy. Preserve the archived original. In the document contents menu, open AI Book Breakdown → MarginNote CLI → Other Methods → Export task bundle for an external agent. Choose General Book Breakdown and text-based source anchors. The names may vary by app version/language.
+### 2. AI independently prepares MarginNote
 
-The agent reads the specific TASK.md, source.json, manifest.json and OUTPUT-CONTRACT.md, then produces result.md with exact source excerpts, concise supporting notes and an argument-based card hierarchy. Import the result through MarginNote; verify highlights, excerpts, map relationships, and return-to-source. Never import the same completed bundle twice.
+While you attend to other things, the agent locates the authorized source PDF, opens the correct study collection, executes the general book-breakdown workflow, writes the exported bundle's result.md and imports it. It verifies original highlights, linked excerpts, concise notes, and mind-map relationships before inviting you to return.
 
-### 3. Co-reading navigation
+The agent handles routine clicks, file processing and import. A user need only supply missing source access or approve permissions where genuinely necessary. The tested implementation is in the [workflow reference](../skills/vibe-reading/references/interaction-workflow.md#2-prepare-the-reading-map); it is not a manual checklist for the reader.
 
-- **Route (20–40 seconds):** the AI identifies the page, passage, argument role, connections to previous/next sections, and a few key terms.
-- **Independent reading (2–4 minutes, flexible):** read the complete English passage yourself, not only the highlights. AI stays quiet; interrupt whenever needed.
-- **Discussion:** ask questions, explain your understanding or challenge the author. AI clarifies difficult terms and checks the evidence, without turning speculation into findings or requiring a quiz on every paragraph.
-- **Next stop:** say “finished” or “continue”; AI guides you to the next meaningful passage and explains the transition.
+### 3. AI navigates your independent reading
 
-For example, if an article says behavioral data are hard to interpret without explaining why, record your question and revisit it in the methods and validation sections.
+AI brings you to the complete paper. At each stop it indicates the exact page and passage, the author's purpose, its relation to previous/next arguments, and a suggested reading time. It stays quiet while you read (usually 2–4 minutes for a meaningful unit). You can interrupt at any time, ask questions, explain interpretations, or challenge the author's evidence. AI checks the source and answers, then navigates to the next stop when you say “finished” or “continue.”
 
-### 4. Organize discussion as card comments
+**AI provides the route. You hold the steering wheel.**
 
-Select the existing source-linked card → Card → Edit Card → Add Comment. Save insights **inside** the existing card rather than creating parallel duplicate branches. Label research content, author viewpoint, AI explanation, my actual viewpoint/question, and relevance to my research. Mark unresolved questions and retain source links. Check that the comment was saved.
+### 4. AI organizes the discussion after the session
 
-After a completed paper, articulate your takeaway and criticism first. Optionally discuss it in English for 5–10 minutes and identify a specific research implication: borrow, adapt and validate, or do not transfer.
+When you say you are finished, AI can continue with the note organization while you step away, provided the session/task remains active and the authorized computer is connected. It finds the existing source-linked card and adds the new discussion as comments inside that card, not as duplicate branches. It verifies that the comments and original-source links remain intact before reporting completion.
+
+The five information categories are research content, author viewpoint, AI explanation, your actual viewpoints/questions, and conditional relevance to your own research. Unresolved questions stay open. After a completed paper, independently articulate a takeaway; optional English discussion and research transfer can follow.
+
+## Automation scope
+
+This is the intended user experience. Native book breakdown, source-linked cards, co-reading navigation, and native card comments have been individually demonstrated, but a fresh-install end-to-end test across other users and devices is still pending. Successful automation depends on the agent being able to load the skill, access the paper and connected computer, and operate a compatible MarginNote version. Required security approvals or true manual takeover still apply. If the connection fails or a feature is unavailable, AI should report what remains unsaved and preserve source-indexed notes rather than claim completion.
 
 ## What success looks like
 
