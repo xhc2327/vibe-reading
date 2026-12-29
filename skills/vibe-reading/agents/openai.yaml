@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Reading"
+  short_description: "Independent paper reading with AI navigation"
+  default_prompt: "Use $vibe-reading to set my reading goal, prepare a source-linked MarginNote map, guide my independent reading and discussion, and organize our insights as card comments."
