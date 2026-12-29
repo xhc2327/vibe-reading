@@ -6,6 +6,8 @@ Vibe Reading is a reusable reading workflow for researchers whose first language
 
 **AI navigates. You read, question, reason, and decide.**
 
+[See the twelve-panel storyboard](../assets/vibe-reading-storyboard.png): an original illustration of the reader's struggle, four-stage workflow, and learning outcome.
+
 ## Requirements and installation
 
 Use Codex/ChatGPT desktop or a compatible Agent Skills environment, and a paper PDF you can lawfully access. The full native workflow needs MarginNote 5, its external-agent Book Breakdown feature and authorized local computer/file access. This skill is a folder of instructions and references, not a background audio listener or an automatic permission grant.

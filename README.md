@@ -9,6 +9,14 @@ A two-agent workflow: Skydive (or a source-mapping assistant) maps the paper, Do
 
 [中文使用指南](#中文使用指南) · [English user guide](./docs/usage-en.md) · [Skill](./skills/vibe-reading/SKILL.md)
 
+## A day in Vibe Reading / 一次共读
+
+![十二格故事板：英文非母语研究者独自精读困难，使用 Vibe Reading 确定目标、备课脑图、自主阅读与实时讨论，再将思考保存为卡片评论，最终形成自己的研究观点](./assets/vibe-reading-storyboard.png)
+
+**从读不下去，到真正读进去。** 第一排：时间投入很多却无法形成理解；第二排：确定目标与准备带原文链接的脑图；第三排：AI 指路、研究者独立阅读并提出问题；第四排：原卡评论、独立复述，以及将洞见迁移到自己的研究。
+
+*An original conceptual illustration, not a screenshot of actual app interfaces. The timer symbolizes the broader reading session; individual reading stops are typically 2–4 minutes.*
+
 ## 中文使用指南
 
 ### 适合谁？
@@ -125,6 +133,7 @@ skills/vibe-reading/
     ├── interaction-workflow.md
     └── notes-and-transfer.md
 docs/usage-en.md
+assets/vibe-reading-storyboard.png
 zh.md
 en.md
 ```
