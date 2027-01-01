@@ -9,7 +9,7 @@ Dot (or an interactive reading partner) guides the discussion, and the researche
 
 [中文使用指南](#中文使用指南) · [English user guide](./docs/usage-en.md) · [Skill](./skills/vibe-reading/SKILL.md)
 
-**试用后欢迎随手留言 / Tried it? [Leave a quick note](https://github.com/xhc2327/vibe-reading/issues/1).** 无需报名或正式测试。
+**试用后欢迎随手留言 / Tried it? [Leave a quick note](https://github.com/xhc2327/vibe-reading/issues/1).** 。
 
 ## A day in Vibe Reading / 一次共读
 
@@ -17,7 +17,6 @@ Dot (or an interactive reading partner) guides the discussion, and the researche
 
 **从读不下去，到真正读进去。** 
 
-*An original conceptual illustration, not a screenshot of actual app interfaces. The timer symbolizes the broader reading session; individual reading stops are typically 2–4 minutes.*
 
 ## 中文使用指南
 
