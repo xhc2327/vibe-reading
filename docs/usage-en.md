@@ -77,6 +77,18 @@ When you say you are finished, AI can continue with the note organization while 
 
 The five information categories are research content, author viewpoint, AI explanation, your actual viewpoints/questions, and conditional relevance to your own research. Unresolved questions stay open. After a completed paper, independently articulate a takeaway; optional English discussion and research transfer can follow.
 
+## Installation troubleshooting
+
+If the installer reports `CERTIFICATE_VERIFY_FAILED`, this is an HTTPS trust-chain issue, not a Skill-format error. Do not disable certificate verification. Ask the agent to use the system trust store or an already installed trusted CA bundle. For a Codex installation with `certifi` available, this example sets the CA bundle only for the current command (ensure the target does not already contain this skill):
+
+```bash
+SSL_CERT_FILE="$(python3 -c 'import certifi; print(certifi.where())')" \
+  python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
+  --url https://github.com/xhc2327/vibe-reading-270101/tree/main/skills/vibe-reading
+```
+
+Locate actual client/Python paths if they differ. If the network is blocked, retrieve the complete folder via an authorized GitHub connection and install it locally. Back up and update an existing copy in place.
+
 ## Automation scope
 
 This is the intended user experience. Native book breakdown, source-linked cards, co-reading navigation, and native card comments have been individually demonstrated, but a fresh-install end-to-end test across other users and devices is still pending. Successful automation depends on the agent being able to load the skill, access the paper and connected computer, and operate a compatible MarginNote version. Required security approvals or true manual takeover still apply. If the connection fails or a feature is unavailable, AI should report what remains unsaved and preserve source-indexed notes rather than claim completion.
