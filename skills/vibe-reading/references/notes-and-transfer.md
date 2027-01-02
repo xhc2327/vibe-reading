@@ -1,4 +1,4 @@
-# Notes and research transfer
+# Notes and research transfer — Agent-only reference
 
 ## Stage 4: native card comments
 - Locate the existing card with the original-highlight anchor. Preserve the prepared card, excerpt and hierarchy; do not add parallel discussion branches.
@@ -12,6 +12,17 @@
 - Where possible add the anchor needed to revisit evidence; otherwise exact page/section/figure and DOI. Verify the comment saved. If UI fails, keep one pending source-indexed note in chat, not a claim that the map was updated.
 - Illustrative example from Fan et al. (2022), p.1028: 【我的问题】作者仅指出外设数据编码为 SRL 过程很困难，却没有在本段解释困难的来源。 【AI解释】本段提出挑战及自动化方案；后续核对过程库和效度验证。 Save the question and response as a single native card comment.
 
+## Pending vs verified write-back
+
+Record each note as:
+- Source locator: paper / printed and PDF page / section or figure / card anchor if available.
+- Category: one of the five above; split distinct categories without repeating the original excerpt.
+- Discussion: actual learner contribution (quote or confirmed paraphrase) and AI explanation separately.
+- Status: pending, saved (receipt), or verified (readback). If the same source and discussion already exist on the card, append only new information.
+- Next action: resume source verification, revisit unresolved question, or no action.
+
+For multiple relevant cards, choose the existing card with the closest source anchor, or cross-reference without duplicating the same note. If the learner provides a correction, update the corresponding claim or note; preserve distinct historical uncertainty where it matters. Never write to the archived original PDF or invent a native save. When native saving is blocked, provide the source-indexed pending content and disclose the failed step.
+
 ## Per-paper synthesis (if reached)
 Citation (authors, year, title, DOI); purpose and actual coverage; question → theoretical lens → design/data/analysis → results → contribution/limitations. Record key takeaways with source links, learner views and unresolved questions. Do not call the paper fully read prematurely.
 
@@ -23,6 +34,14 @@ Citation (authors, year, title, DOI); purpose and actual coverage; question → 
 5. One concrete research decision or remaining question.
 
 Keep outcome evidence separate from process labels; different observable behaviors may serve the same SRL function and identical actions may serve different functions. Distinguish measurement validity, association, and causation.
+
+## Completion report
+
+At the end of a session, report:
+1. What was actually read (sections/pages) and what remains deferred.
+2. Learner's takeaways/questions only if expressed; optionally invite their own synthesis, without supplying a fake first-person response.
+3. Which native annotations were verified, and what remains pending; include source locators.
+4. A next reading location and, when requested, a conditional research transfer or English discussion.
 
 ## Research roadmap
 Use the user's existing research-centered map, organized by RQ, theory/constructs, methods and validation, findings and boundaries, implications and open questions. Link to existing anchored cards rather than copying duplicate branches. Save the learner's English discussion and useful expressions if undertaken; preserve actual words, content feedback and deferred points.
