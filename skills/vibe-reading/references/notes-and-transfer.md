@@ -2,7 +2,7 @@
 
 ## Stage 4: native card comments
 - Locate the existing card with the original-highlight anchor. Preserve the prepared card, excerpt and hierarchy; do not add parallel discussion branches.
-- MarginNote 5: select the card → 卡片 → 编辑卡片 → 添加评论 → paste in the verified active comment field → click away and check saved card content. Source link must still return to the corresponding passage. The “加为评论” menu can be context-dependent; prefer this tested edit-card route.
+- MarginNote 5: select the actual source-linked card in navigation mode (turn off the outline's 编辑 toggle if it causes inline text editing; verify the selected item) → 卡片 → 编辑卡片 → 添加评论 → paste in the verified active comment field → close the card editor via its down-chevron or click away, then check the original excerpt and new comment in the same card. Select a different card, return, and verify the comment persists, rather than assuming a paste was saved. Source link must still return to the corresponding passage. The “加为评论” menu can be context-dependent; prefer this tested edit-card route.
 - Distinguish five categories, using only the relevant categories in each comment:
   1. 【研究内容】 verifiable research question, design, sample, data, theory, measures, analysis and results.
   2. 【作者观点】 what the authors explicitly argue, with page/section/figure and original excerpt.
