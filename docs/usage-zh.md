@@ -118,6 +118,14 @@ AI 分类保存五种信息：
 
 ### 常见问题
 
+- **安装器提示 `CERTIFICATE_VERIFY_FAILED`？** 这是 Python 的 HTTPS 信任链问题，并非 Skill 格式错误。不要关闭证书验证。请 Agent 使用系统信任证书或已经安装的可信 CA 证书包重试。若本机已有 `certifi`，Codex 内置安装器可按下列示例使用（仅此次命令生效，先确认目标目录没有同名 Skill）：
+  ```bash
+  SSL_CERT_FILE="$(python3 -c 'import certifi; print(certifi.where())')" \
+    python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
+    --url https://github.com/xhc2327/vibe-reading-270101/tree/main/skills/vibe-reading
+  ```
+  若客户端目录或 Python 环境不同，请 Agent 发现实际路径。若仍不能下载，使用可信 GitHub 连接获取完整 Skill 文件夹后手动安装。已有 Skill 先备份更新原目录。
+
 - **没有电脑控制权限？** 仍可以使用页码/章节/图表导航及聊天笔记，不能声称保存了原生标注。
 - **拆书结果没有显示？** 检查任务包、原文锚点及导入结果，避免重复导入。
 - **电脑控制卡顿？** 使用提前备好的高亮和明确阅读路标，保留实时对话，不另开网页阅读器或使用预录讲解替代。
