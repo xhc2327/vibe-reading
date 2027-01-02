@@ -1,12 +1,29 @@
 # Interaction workflow (four stages)
 
-Read only the relevant stage. The main Skill controls scope. Use the reader's preferred language for navigation and explanations while preserving English terminology. Avoid redundant check-ins.
+Agent-only reference. Read only the relevant stage. The main Skill controls scope. Use the reader's preferred language for navigation and explanations while preserving English terminology. Avoid redundant check-ins.
+
+## Session state and recovery
+
+Maintain this lightweight record in the current conversation or an authorized session note; no external database required.
+
+| Field | Required contents |
+|---|---|
+| Paper | Actual title, authors/year and DOI if known; authorized source; printed vs PDF pagination |
+| Goal | Learner's own purpose, time budget, agreed core/optional units |
+| Mode | Native MarginNote / source-locator fallback; available tools and verified permissions |
+| Progress | Read, deferred, and unread units; last source location; next unit |
+| Evidence | Verbatim source excerpt or locator, figure/table ID, claim/evidence boundary |
+| Discussion | Learner's actual questions and views; AI explanation separately labeled; unresolved items |
+| Notes | Card ID or locator, status pending/saved/verified, reason for any failure |
+| Close | Confirmed coverage, learner takeaway if offered, optional transfer/English exercise and next step |
+
+On a new session, obtain only missing fields that affect the immediate work. On resume, reconstruct from actual records and confirm a changed goal when needed; never silently reset or duplicate prior work. If the paper is inaccessible, use the title to locate an authorized source or ask the learner for a copy; do not invent page numbers.
 
 ## 1. Set the reading goal
 
 Input: authorized original or study copy, title/DOI, edition and journal vs PDF pagination, reading purpose, current RP/RQ and prior knowledge when relevant, time budget.
 
-Output: a compact reading plan: goal, expected learning outcome, priority sections/pages, author's argument roles, estimated reading/discussion time, core and optional material, stopping point. Agree the goal; infer known facts, ask only genuinely unresolved decisions.
+Output: a compact reading plan: goal, expected learning outcome, priority sections/pages, author's argument roles, estimated reading/discussion time, core and optional material, stopping point. Agree the goal; infer known facts, ask only genuinely unresolved decisions. Give a short route table listing unit, printed/PDF locator, purpose, priority and minutes. If the requested goal is narrow, keep the route narrow. If the learner has not specified a goal, offer 2–3 plausible focus choices based on verified structure. Acknowledge a choice before preparation.
 
 Example: “The purpose is to understand how multiple trace-data channels become credible SRL process evidence; read the Introduction, Figure 1, Methods, result comparisons and validation/limitations, not every formula.”
 
@@ -18,9 +35,17 @@ Example: “The purpose is to understand how multiple trace-data channels become
    `[excerpt: "exact continuous text from source.json" page: N]`
    Use block IDs only when the actual anchorMode is block and copy valid IDs verbatim. Follow current OUTPUT-CONTRACT.md for depth/style/tag metadata. Do not use double-bracket title references to link cards: this contract can merge cards; avoid unless merging is explicitly intended.
 4. Import result using native workflow; confirm the correct learning collection, source-linked cards/map, visible document highlights, and return-to-source at several key passages (including one late page). If an imported marker already exists, do not rerun the same bundle. Prepared notes are not learner understanding; avoid invented first-person views. Prepare all goal-essential highlights before starting live reading and label pending coverage.
-5. If native import unavailable, give source-linked notes with precise locators and clearly label what remains unimported. Do not solve by opening an unrelated reader or making pre-recorded lecture software.
+5. If native import unavailable, give source-linked notes with precise locators and clearly label what remains unimported. If an operation returns an ambiguous result, inspect the actual study collection and imported cards before retrying; do not rerun an import just because its receipt is missing. Stop after a confirmed unsupported operation or denied permission and move to fallback; do not circumvent user security controls. Do not solve by opening an unrelated reader or making pre-recorded lecture software.
 
 Map backbone: reading goal → question/gap → theory/constructs → method/data → results/evidence → contribution/limits → RP relevance (where useful). Keep English keywords visible. Source excerpts are evidence, not full paragraphs indiscriminately highlighted.
+
+### Native preparation verification
+
+Before inviting the learner back, ensure the original source remains unmodified, the intended study collection is active, each core unit has a verifiable anchor, and representative excerpts (including one late in the route) open the correct passage. Mark any missing coverage individually. Give the reader only the route and preparation status, not the technical log unless asked.
+
+### Source-locator fallback
+
+If no native reader integration is available, use the authorized source directly; record printed page/PDF page and headings plus short exact excerpts, figure/table labels and the argument role. Give precise start/end locators, and invite the learner to open/read that passage in their own reader. Keep pending comments in a source-indexed note, distinguishing from verified native saves. Avoid claiming a highlight, cursor or map is present without checking.
 
 ## 3. Co-reading navigation
 
@@ -34,6 +59,14 @@ A four-phase micro-loop:
 Illustrative example (Fan et al., 2022, p.1028): route to Detecting learning actions and SRL processes, first paragraph on peripheral data; focus on what it captures and why interpretation is difficult. Give 3 minutes. A reader might independently identify that the paragraph only asserted the challenge, not its causes. Confirm that precise observation; leave the open question for the later process-library/validation section instead of inventing the author's answer.
 
 Argument-unit record: source locator and native anchor if available; role (gap/definition/method/evidence/result/limit); previous/next relation; reader's state; question/answer and actual words; deferred question. The purpose is independent understanding, not question frequency.
+
+### Responding to different reading signals
+
+- "I don't understand": ask which sentence if the obstruction is unclear; explain the term or concept first, then connect to the paragraph's argument. For complex methods or equations, work one step at a time; don't skip expressions the learner asks about.
+- "I think X": locate the supporting passage; explain whether the inference is supported, only partly supported, or goes beyond the data. If evidence is inconclusive, state what would resolve it.
+- "I disagree": distinguish disagreement with the author, the evidence, and the assistant's explanation. Compare plausible readings; don't force agreement.
+- "Continue": navigate to the next agreed unit without requiring a quiz. If the learner's time is short, prioritize unread core units and mark the rest deferred.
+- "Stop"/"pause": stop teaching immediately; preserve current position. On a clear end-of-session request, proceed to note organization within authorized scope.
 
 ## 4. Organize discussion as comments
 
