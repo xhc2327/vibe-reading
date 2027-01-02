@@ -91,12 +91,12 @@ Locate actual client/Python paths if they differ. If the network is blocked, ret
 
 ## Automation scope
 
-This is the intended user experience. Native book breakdown, source-linked cards, co-reading navigation, and native card comments have been individually demonstrated, but a fresh-install end-to-end test across other users and devices is still pending. Successful automation depends on the agent being able to load the skill, access the paper and connected computer, and operate a compatible MarginNote version. Required security approvals or true manual takeover still apply. If the connection fails or a feature is unavailable, AI should report what remains unsaved and preserve source-indexed notes rather than claim completion.
+This is the intended user experience. Native book breakdown, source-linked cards, co-reading navigation, and card comments have been individually demonstrated. On 2027-01-02, a two-page synthetic test on Mac verified native task export, eight exact source anchors, map import, cross-page return to source, and an in-card comment saved and read back; the Codex fallback flow was also tested. Real research reading across other users and devices is still pending. Successful automation depends on the agent being able to load the skill, access the paper and connected computer, and operate a compatible MarginNote version. Required security approvals or true manual takeover still apply. If the connection fails or a feature is unavailable, AI should report what remains unsaved and preserve source-indexed notes rather than claim completion.
 
 ## What success looks like
 
 You can independently explain the main research problem and argument, identify a meaningful question or limitation, and articulate a concrete research implication grounded in evidence. A large collection of AI-generated highlights is not the same as learning.
 
-If computer control is unavailable, use precise page and section locators and keep source-indexed notes in chat; never pretend an annotation has been saved. If import fails, verify the current bundle contract and report what remains unsaved. Preserve the live, interruptible dialogue instead of using a prerecorded lecture.
+If computer control is unavailable, use precise page and section locators and keep source-indexed notes in chat; never pretend an annotation has been saved. If the default app bundle folder cannot be read, the agent should choose an authorized accessible local export folder via the native picker, import only the completed bundle, and restore temporary export preferences when appropriate. If import fails, verify the current bundle contract and report what remains unsaved. Preserve the live, interruptible dialogue instead of using a prerecorded lecture.
 
 [Return to README](../README.md) · [Detailed workflow reference](../skills/vibe-reading/references/interaction-workflow.md)
