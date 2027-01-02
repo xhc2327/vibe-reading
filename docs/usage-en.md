@@ -1,6 +1,6 @@
 # Vibe Reading — User Guide
 
-[中文指南](../README.md) · [Skill source](../skills/vibe-reading/SKILL.md)
+[中文指南](./usage-zh.md) · [Skill source](../skills/vibe-reading/SKILL.md)
 
 Vibe Reading is a reusable reading workflow for researchers whose first language is not English. You may spend hours reading a paper and still struggle to reconstruct its argument, develop your own view, or apply an insight to your research. The skill supports that work rather than doing the thinking for you.
 
@@ -10,24 +10,29 @@ Vibe Reading is a reusable reading workflow for researchers whose first language
 
 ## Requirements and installation
 
-Use Codex/ChatGPT desktop or a compatible Agent Skills environment, and a paper PDF you can lawfully access. The full native workflow needs MarginNote 5, its external-agent Book Breakdown feature and authorized local computer/file access. This skill is a folder of instructions and references, not a background audio listener or an automatic permission grant.
+Use Codex or another environment that actually supports loading Agent Skills, and a paper PDF you can lawfully access. The full native workflow needs MarginNote 5, its external-agent Book Breakdown feature and authorized local computer/file access. This skill is a folder of instructions and references, not a background audio listener or an automatic permission grant.
 
 In Codex, ask the installer:
 
 ```text
-$skill-installer Install the skill from https://github.com/xhc2327/vibe-reading/tree/main/skills/vibe-reading
+$skill-installer Install the skill from https://github.com/xhc2327/vibe-reading-270101/tree/main/skills/vibe-reading
 ```
 
 Or clone and copy the complete folder:
 
 ```bash
-git clone https://github.com/xhc2327/vibe-reading.git
-mkdir -p "$HOME/.agents/skills"
-test ! -e "$HOME/.agents/skills/vibe-reading" && \
-  cp -R vibe-reading/skills/vibe-reading "$HOME/.agents/skills/vibe-reading"
+git clone https://github.com/xhc2327/vibe-reading-270101.git
+cd vibe-reading-270101
+SKILLS_DIR="${CODEX_HOME:-$HOME/.codex}/skills"
+mkdir -p "$SKILLS_DIR"
+if [ ! -e "$SKILLS_DIR/vibe-reading" ]; then
+  cp -R skills/vibe-reading "$SKILLS_DIR/vibe-reading"
+else
+  printf '%s\n' 'Already installed: back up and update the existing skill in place.'
+fi
 ```
 
-If the same skill is installed, back it up and intentionally update it; do not install duplicate versions. A project can use its `.agents/skills/` directory instead. Consult the [official skill documentation](https://learn.chatgpt.com/docs/build-skills) for your client. Restart Codex if it does not appear. This is a standalone skill, not a published plugin.
+If the same skill is installed, ask the agent to locate the currently loaded folder, back it up and update its complete contents in place, including references and UI metadata. Some clients use ~/.agents/skills or a project-level folder instead; use the directory actually discovered. Start a new conversation or restart if discovery fails. The repository was renamed, but the invocation remains `$vibe-reading`. Consult the [official skill documentation](https://learn.chatgpt.com/docs/build-skills). This is a standalone skill, not a published plugin.
 
 ## How to use it: just tell AI what you want to read
 
@@ -38,6 +43,15 @@ I want to read [paper title].
 ```
 
 If the paper is unavailable, provide an authorized PDF. If the skill is not automatically selected, invoke `$vibe-reading` explicitly. Grant only the necessary local application/file permissions when asked. **You do not need to manually execute the four-stage procedure.** AI takes care of the mechanics; you define the goal, read, think and discuss.
+
+## Your tasks as the learner
+
+- State what you want to understand, your available time and the paper or authorized PDF.
+- Read the complete original passage at each stop, not only the highlighted words. Interrupt with "pause", "explain this term", "I disagree", or "continue".
+- At the end, explain the argument and evidence in your own words; identify one question or limitation, and a possible research application if relevant. Say when you have no conclusion yet.
+- Confirm what should be recorded and where to resume. Optional: a 5–10-minute English discussion after finishing the paper; one question at a time.
+
+You do not have to click through the app, manage task bundles or prepare the notes. Those are **the agent's** responsibilities. The separate [agent instructions](../skills/vibe-reading/SKILL.md) describe how to execute them.
 
 ## What the agent does for you
 
