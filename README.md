@@ -60,10 +60,6 @@ zh.md
 en.md
 ```
 
-## The Five Wins / 五胜论
-- [中文版](./zh.md)
-- [English](./en.md)
-
 **试用后欢迎留言 / Tried it? [Leave a quick note](https://github.com/xhc2327/vibe-reading-270101/issues/1).**
 
 By **ChaoXihuan**.
