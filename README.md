@@ -1,8 +1,5 @@
 # Vibe Reading
 
-> **AI 是导航者，研究者握方向盘。**  
-> **The AI is the navigator. The researcher holds the steering wheel.**
-
 面向英文非母语研究者的交互式论文阅读 Skill。帮助读者理解英文期刊的论证结构、形成自己有证据的观点，并将洞见应用于未来研究。它不是 AI 摘要生成器，也不是预录课程。
 
 Dot (or an interactive reading partner) guides the discussion, and the researcher does the thinking.
