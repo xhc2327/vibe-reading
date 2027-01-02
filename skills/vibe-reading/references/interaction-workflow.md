@@ -66,7 +66,7 @@ Argument-unit record: source locator and native anchor if available; role (gap/d
 - "I think X": locate the supporting passage; explain whether the inference is supported, only partly supported, or goes beyond the data. If evidence is inconclusive, state what would resolve it.
 - "I disagree": distinguish disagreement with the author, the evidence, and the assistant's explanation. Compare plausible readings; don't force agreement.
 - "Continue": navigate to the next agreed unit without requiring a quiz. If the learner's time is short, prioritize unread core units and mark the rest deferred.
-- "Stop"/"pause": stop teaching immediately; preserve current position. On a clear end-of-session request, proceed to note organization within authorized scope.
+- "Stop"/"pause": stop teaching immediately; preserve current position. On a clear end-of-session request, proceed to note organization within authorized scope. If a pause and a comprehension difficulty occur in the same message, acknowledge the pause and record the question without immediately explaining. Resume the explanation only when the learner explicitly asks for help or returns to substantive discussion.
 
 ## 4. Organize discussion as comments
 
